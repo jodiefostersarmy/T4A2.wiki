@@ -1,1 +1,1 @@
-# Please use the side bar to the right to navigate 👉
+# Please use the side bar on the right to navigate 👉
