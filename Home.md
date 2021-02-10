@@ -15,12 +15,38 @@ Essentially this app is a learning tool that builds off of the spaced repetition
 - Can search local database/third-party API for dictionary definitions
 - Has it's own UI for the display of data
 - Email/SMS forwarding (Twilio)
+- User dashboard
+    - Goal visualiser that keeps the user's goals in focus
+    - A tracker that allows the user to define goals of words to learn per week/month/year
 - CRUD functionality
     - Personal user profile page
+    - Update email address
+    - Update bio section
+- Personal definition database counter
 - Data graph to show average words searched per week
-- Tags to group the words into specific genres, such as philosophical terms, social science, scientific, or even based on project.
-- A tracker that allows the user to define goals of words to learn per week/month/year, and a visualiser that keeps the user's goals in focus.
+- Tags to group the words into specific genres
+    - e.g. such as 'philosophical terms', 'social science', 'scientific', or even based on 'project'
 
 ## Target Audience
 
+- Students of all levels, as it acts like digital flash cards/learning tool
+- Authors/Journalists who want to use correct wording to create the desired effect
+- Retirees who would like to maintain an active mind
+- Cross word enthusiasts
+- ...Or just your general erudite
+
 ## Tech Stack
+
+- Python
+- PostgreSQL
+- Markdown
+- Flask
+- Django
+- Gunicorn
+- HTML5
+- NGINX
+- Amazon EC2
+- Amazon S3
+- Amazon EKS
+- Amazon VPC
+- Docker
