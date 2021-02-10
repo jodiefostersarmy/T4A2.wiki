@@ -4,7 +4,22 @@ T4A2 is a project borne from the requirement of the last assessment at Australia
 
 ## Purpose
 
+T4A2 is a dictionary app that searches a third-party dictionary API for the definition of a chosen word and stores the word and its definition in the user's profile local database and the applications database. Its job is to build a personal dictionary for that particular user, and the app will send a reminder of this definition either by email or SMS after a certain amount of time has elapsed.
+
+The app will search the local app database first to see if that word has been stored by another user, but if it hasn't, it will call the third-party dictionary API and return the definition, and also save this word to the app's definition database. The aim is to prevent calling the API unnecessarily and incurring large costs, instead it will search the local definition database.
+
+Essentially this app is a learning tool that builds off of the spaced repetition method, and it solves the problem of having to look up a word multiple times, the app aims to commit each word to the user's long-term memory.
+
 ## Functionality/Features
+
+- Can search local database/third-party API for dictionary definitions
+- Has it's own UI for the display of data
+- Email/SMS forwarding (Twilio)
+- CRUD functionality
+    - Personal user profile page
+- Data graph to show average words searched per week
+- Tags to group the words into specific genres, such as philosophical terms, social science, scientific, or even based on project.
+- A tracker that allows the user to define goals of words to learn per week/month/year, and a visualiser that keeps the user's goals in focus.
 
 ## Target Audience
 
