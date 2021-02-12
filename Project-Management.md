@@ -1,5 +1,7 @@
 # Project Management
-<br />
+
+
+
 Below is the progression of my project management kanban board, which can also be viewed [here](https://github.com/jodiefostersarmy/T4A2/projects/1).
 
 
