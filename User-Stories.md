@@ -20,3 +20,49 @@
 
 - Definition Tag
 - Spaced Repetition: [4], [2]. [6]
+
+
+
+ ### Header
+ 
+ **Name**: Shira Mizrahi
+ **Summary Quote**: "My English is not as good as my classmates, I want to improve my vocabulary."
+
+ ### Demographic Profile
+ 
+ **Personal Background:** 
+ 
+ - Age: 15
+ - Gender: Female
+ - Ethnicity: Israeli
+ - Education: High school student
+ - Persona group: Immigrant student
+ - Family Status: Single
+
+**Professional background:** 
+
+- Occupation: Full-time student
+
+**User environment:**
+
+- mobile phone
+- shares computer with Family
+- school library
+- local library
+
+**Psychographics:**
+
+- Shira aspires to work in the journalism industry.
+- She wants to change the world.
+- Wants to be taken seriously
+- Has the desire to express herself clearly
+
+### End goal:
+
+When Shira uses the dictionary app, she wants to find definitions that she can add to her vocabulary and commit them to her long-term memory.
+
+### Scenario:
+
+"I would like to add to my vocabulary at a quick pace, as I would like to work in the journalism field. My family are immigrants,
+ so I don't speak much English at home. I would like to be able to improve my English that allows me access where ever I am, as our family shares 
+  one computer, and I use what little I have with it on school work assignments."
