@@ -11,3 +11,4 @@ Below is the progression of my project management kanban board, which can also b
 ![2](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/2.png?raw=true)
 ![4](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/4.png?raw=true)
 ![5](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/5.png?raw=true)
+![6](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/6.png?raw=true)
