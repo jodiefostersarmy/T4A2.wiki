@@ -22,6 +22,7 @@
 - Spaced Repetition: [4], [2]. [6]
 
 
+## Student
 
  ### Header
  
@@ -52,7 +53,7 @@
 
 **Psychographics:**
 
-- Shira aspires to work in the journalism industry.
+- Shira aspires to work in law.
 - She wants to change the world.
 - Wants to be taken seriously
 - Has the desire to express herself clearly
@@ -63,6 +64,52 @@ When Shira uses the dictionary app, she wants to find definitions that she can a
 
 ### Scenario:
 
-"I would like to add to my vocabulary at a quick pace, as I would like to work in the journalism field. My family are immigrants,
+"I would like to add to my vocabulary at a quick pace, as I would like to work as a lawyer. My family are immigrants,
  so I don't speak much English at home. I would like to be able to improve my English that allows me access where ever I am, as our family shares 
   one computer, and I use what little I have with it on school work assignments."
+
+<br />
+
+## Journalist/Author
+ ### Header
+ 
+ **Name**: Jamal Bennett 
+ **Summary Quote**: "I just want something that can keep track of all editorial specific words in one place!"
+
+ ### Demographic Profile
+ 
+ **Personal Background:** 
+ 
+ - Age: 42
+ - Gender: Male
+ - Ethnicity: African American
+ - Education: Journalism Graduate from UC Berkeley
+ - Persona group: Full-time mid-career professional
+ - Family Status: Married with 2 children
+
+**Professional background:** 
+
+- Occupation: Investigative Journalist
+
+**User environment:**
+
+- mobile phone
+- laptop
+- office hot desk
+- dining table
+- back of taxi
+
+**Psychographics:**
+
+- Jamal values efficiency
+- Tends to work across multiple projects at one time
+- Likes to compartmentalise 
+- Favours convenience over choice
+
+### End goal:
+
+When using the dictionary app, wants to provide comprehensive definitions and be able to search for personal definitions by topic.
+
+### Scenario:
+
+"When I work, I tend to work across multiple projects that might start at the impact of plastic pollution on the Chilean fishing industry to the impact of Cyber crime on commercial industries. I want to be able to quickly bring up key terms in each editorial piece without having to look them up each time, organised by project."
