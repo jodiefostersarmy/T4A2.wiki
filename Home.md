@@ -1,39 +1,41 @@
+<p align="center">
+<img src="https://github.com/jodiefostersarmy/T4A2/blob/main/docs/images/dictionary.jpg" width="30%" height="auto" />
+</p>
+
+
 # T4A2 Description
 
-T4A2 is a project borne from the requirement of the last assessment at Australian Institute of Technology's Code, Cloud and Cyber bootcamp course. It is an application that allows the user to look up words via a dictionary API and stores them in a private database. After a set amount of time, the app will text the word to the user's mobile to remind them in hopes of improving their vocabulary. The aim is to expose the user to an evidence-based learning technique called 'Spaced Repetition', that was traditionally performed with flash cards.
+T4A2 is a project borne from the requirement of the last assessment at Australian Institute of Technology's Code, Cloud and Cyber bootcamp course. It is an application that allows the user to look up words via a dictionary API and stores them in a private database. After a set amount of time, the app will send a notification to the user's account or device to remind them in hopes of improving their vocabulary. The aim is to expose the user to an evidence-based learning technique called 'Spaced Repetition', that was traditionally performed with flash cards.
 
 ## Purpose
 
-T4A2 is a dictionary app that searches a third-party dictionary API for the definition of a chosen word and stores the word and its definition in the user's profile local database and the applications database. Its job is to build a personal dictionary for that particular user, and the app will send a reminder of this definition either by email or SMS after a certain amount of time has elapsed.
+The purpose of this app is to solve the problem of [lethologica](https://www.bbc.com/future/article/20160202-lethologica-when-a-words-on-the-tip-of-your-tongue#:~:text=Lethologica%20is%20the%20technical%20term,word%20derived%20from%20classical%20Greek.); another way of saying this is where we have a word 'on the tip of our tongue'. 
 
-The app will search the local app database first to see if that word has been stored by another user, but if it hasn't, it will call the third-party dictionary API and return the definition, and also save this word to the app's definition database. The aim is to prevent calling the API unnecessarily and incurring large costs, instead it will search the local definition database.
+By categorising definitions, we create associations between ideas like similarities/differences, to simplify our understanding of the world. Along with regular exposure to the words and their definitions, we commit them to long-term memory as repetition elicits strong chemical interactions at the synapse of our neuron. This will mean a more effective and efficient work flow for those who need to perform on a high level in their communication, ranging from students all the way to professionals working in a wide range of industries.
 
-Essentially this app is a learning tool that builds off of the spaced repetition method, and it solves the problem of having to look up a word multiple times, the app aims to assist the user's desire to commit each word to their long-term memory.
 
 ## Functionality/Features
 
-- Can search local database/third-party API for dictionary definitions
-- Email/SMS forwarding (Twilio)
-- User dashboard
-    - Goal visualiser that keeps the user's goals in focus
-    - A tracker that allows the user to define goals of words to learn per week/month/year
+- Saving words to personal database
+- Notifications for timestamped definitions
+    - Web interface notifications
+    - Email/SMS forwarding (Twilio)
 - CRUD functionality
     - Folder description
     - Folder images CRUD
     - Update email address
-    - Saved words
-- Web interface notifications
-- Personal definition database counter
-- Allows words to be put into folder/s nominated by user
+    - Save words
+    - Delete words
+- Tagging functionality
+    - Attach tag to words to categorise into folders
     - e.g. such as 'philosophical terms', 'social science', 'scientific', or even based on 'project'
 
 ## Target Audience
 
-- Students of all levels, as it acts like digital flash cards/learning tool
-- Authors/Journalists who want to use correct wording to create the desired effect
-- Retirees who would like to maintain an active mind
-- Cross word enthusiasts
-- ...Or just your general erudite
+- Students // From kindergarten to tertiary students
+- Professionals // Any professional who requires a high level of communication in their job
+- Retirees // Who would like to train their explicit long-term memory
+- Hobbyists // People who like crosswords or reading leisurely
 
 ## Tech Stack
 
