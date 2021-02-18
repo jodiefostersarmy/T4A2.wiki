@@ -11,7 +11,9 @@ T4A2 is a project borne from the requirement of the last assessment at Australia
 
 The purpose of this app is to solve the problem of [lethologica](https://www.bbc.com/future/article/20160202-lethologica-when-a-words-on-the-tip-of-your-tongue#:~:text=Lethologica%20is%20the%20technical%20term,word%20derived%20from%20classical%20Greek.); another way of saying this is where we have a word 'on the tip of our tongue'. 
 
-By categorising definitions, we create associations between ideas like similarities/differences, to simplify our understanding of the world. Along with regular exposure to the words and their definitions, we commit them to long-term memory as repetition elicits strong chemical interactions at the synapse of our neuron. This will mean a more effective and efficient work flow for those who need to perform on a high level in their communication, ranging from students all the way to professionals working in a wide range of industries.
+By categorising definitions, we create associations between ideas like similarities/differences, to simplify our understanding of the world. Along with regular exposure to the words and their definitions, we commit them to long-term memory as repetition elicits strong chemical interactions at the synapse of our neuron. 
+
+This will mean a more effective and efficient work flow for those who need to perform on a high level in their communication, ranging from students all the way to professionals working in a wide range of industries.
 
 
 ## Functionality/Features
