@@ -1,1 +1,10 @@
-# Wireframes
+![Landing Page](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/1.png)
+![Create Account](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/2.png)
+![Log In](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/3.png)
+![Home/Search](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/4.png)
+![Account](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/5.png)
+![Folders](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/6.png)
+![Folder words](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/7.png)
+![Search words](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/8.png)
+![Search words error](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/9.png)
+![All saved words](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/10.png)
