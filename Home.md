@@ -13,7 +13,6 @@ Essentially this app is a learning tool that builds off of the spaced repetition
 ## Functionality/Features
 
 - Can search local database/third-party API for dictionary definitions
-- Has it's own UI for the display of data
 - Email/SMS forwarding (Twilio)
 - User dashboard
     - Goal visualiser that keeps the user's goals in focus
@@ -23,8 +22,7 @@ Essentially this app is a learning tool that builds off of the spaced repetition
     - Update email address
     - Update bio section
 - Personal definition database counter
-- Data graph to show average words searched per week
-- Tags to group the words into specific genres
+- Allows words to be put into folder/s nominated by user
     - e.g. such as 'philosophical terms', 'social science', 'scientific', or even based on 'project'
 
 ## Target Audience
