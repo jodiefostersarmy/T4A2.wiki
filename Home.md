@@ -35,16 +35,14 @@ Essentially this app is a learning tool that builds off of the spaced repetition
 
 ## Tech Stack
 
-- Python
-- PostgreSQL
-- Markdown
-- Flask
-- Django
-- Gunicorn
-- HTML5
-- NGINX
-- Amazon EC2
-- Amazon S3
-- Amazon EKS
-- Amazon VPC
-- Docker
+- Python / Language used for the backend
+- PostgreSQL / Used as the Relational Database Management System for user information and definition database
+- Markdown / Used for the README and other documentation
+- Flask / Web framework for the application
+- Jinja2 / Web templating to connect the Python backend with the front-end.
+- Gunicorn / WSGI server to forward the HTTP requests to our app end points.
+- HTML5 / Web page template language
+- NGINX / Web server for our application
+- Amazon EC2 / Cloud computer which holds our application and database
+- Amazon VPC / Virtual Private Cloud that secures our EC2 app to the Postgres database in a private subnet in the VPC.
+- Docker / Contains the images of our flask application that will run on EC2 instances
