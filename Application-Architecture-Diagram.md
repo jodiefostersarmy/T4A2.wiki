@@ -16,7 +16,7 @@
 - The database will be hosted on a t2.micro EC2 instance using a Ubuntu 20.04 server with 8GB of storage. It will hold both user information and definitions.
 
 ## [6] Third-Party API
-- The app int he EX2 will make a call to the external API at dictionaryapi.com if the definition is not found int he local database first. The return data is sent to the Internet Gateway [2], which will then be sent to the EC2 application that will template the UI for the User on the front-end. Return data is sent to the Internet Gateway.
+- The app in the EC2 will make a call to the external API at dictionaryapi.com if the definition is not found int he local database first. The return data is sent to the Internet Gateway [2], which will then be sent to the EC2 application that will template the UI for the User on the front-end. Return data is sent to the Internet Gateway.
 
 ## [7] NAT Gateway
 - The Network Address Translation allows our Postgres Server on the EC2 instance in the private subnet to talk with the internet. This happens by the request to the internet gateway attached to the VPC, and the NAT gateway will send back the information to the correct private UP address via the gateway.
