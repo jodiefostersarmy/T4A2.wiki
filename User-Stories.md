@@ -1,5 +1,5 @@
 ## Shira's user story:
-As an immigrant student, I want to receive regular notifications of new words that I have looked up, so that I can commit them to long-term memory.
+As an immigrant student, I want to improve my english by receiving regular notifications of new words that I have looked up, so that I can commit them to long-term memory.
 
 ![Shira Mizrahi](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/user_stories/shira_user_story.jpg?raw=true)
 
