@@ -19,6 +19,6 @@
 ## Search words [error]
 ![Search words error](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/10-2.png)
 ## All saved words
-![All saved words](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/11.png)
+![All saved words](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/11-2.png)
 ## Reminder/Notification page
-![Reminder/Notification page](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/12.png)
+![Reminder/Notification page](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/wireframes/12-2.png)
