@@ -3,6 +3,7 @@
 - A word must have a definition and pronunciation
     - we would like to track when it was added, when it was last updated and if there is a reminder feature activated.
     - the user can choose to turn on notifications for saved words
+    - a word is not stored unless it is saved by the user
 
 - A user can create multiple folders
     - each folder can contain as many words as it wants
