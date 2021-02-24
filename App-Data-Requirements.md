@@ -8,8 +8,6 @@
 
 - A reminder can be set for a word, but can only be set for saved words. This will not affect any other user database using that word, only the user who has set the reminder.
 
-- 
-
 
 - A user can create multiple folders
     - each folder can contain as many words as it wants
