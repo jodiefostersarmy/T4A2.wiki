@@ -18,7 +18,8 @@ This will mean a more effective and efficient work flow for those who need to pe
 
 ## Functionality/Features
 
-- Saving words to personal database
+- Authenticate users on login.
+- Allow users to save words to personal database.
 - Notifications for timestamped definitions
     - Web interface notifications
     - Email/SMS forwarding (Twilio)
