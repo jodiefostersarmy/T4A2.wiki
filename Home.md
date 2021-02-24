@@ -20,18 +20,12 @@ This will mean a more effective and efficient work flow for those who need to pe
 
 - Authenticate users on login.
 - Allow users to save words to personal database.
-- Notifications for timestamped definitions
-    - Web interface notifications
-    - Email/SMS forwarding (Twilio)
-- CRUD functionality
-    - Folder description
-    - Folder images CRUD
-    - Update email address
-    - Save words
-    - Delete words
-- Tagging functionality
-    - Attach tag to words to categorise into folders
-    - e.g. such as 'philosophical terms', 'social science', 'scientific', or even based on 'project'
+- Allow users to set up notification forwarding.
+- Allow users to CRUD folders to store words by category
+- Allow users to search for word from database and API.
+- Allow users to CRUD their word database.
+
+
 
 ## Target Audience
 
