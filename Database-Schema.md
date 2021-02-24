@@ -1,1 +1,1 @@
-![Entity Relationship Diagram for Database Schema](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/database/ERD.jpg)
+![Entity Relationship Diagram for Database Schema](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/database/db_schema.jpg)
