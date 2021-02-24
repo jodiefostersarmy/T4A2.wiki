@@ -1,9 +1,15 @@
 - A user must have an name, email and mobile number
 
-- A word must have a definition and pronunciation
-    - we would like to track when it was added, when it was last updated and if there is a reminder feature activated.
-    - the user can choose to turn on notifications for saved words
-    - a word is not stored unless it is saved by the user
+- This app functions by allowing the user to search the database/dictionary to save words.
+
+- Each word must have a definition and pronunciation. No word is stored, unless it has been saved by a user.
+
+- A single word can be saved by multiple users. We would like to keep track of when each user saved this word into their database.
+
+- A reminder can be set for a word, but can only be set for saved words. This will not affect any other user database using that word, only the user who has set the reminder.
+
+- 
+
 
 - A user can create multiple folders
     - each folder can contain as many words as it wants
