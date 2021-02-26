@@ -29,3 +29,4 @@ Below is the progression of my project management kanban board, which can also b
 ![15](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/15.png?raw=true)
 **Feb 26th**
 ![16](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/16.png?raw=true)
+![17](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/17.png?raw=true)
