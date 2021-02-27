@@ -30,3 +30,6 @@ Below is the progression of my project management kanban board, which can also b
 ## Feb 26th - Beginning of Backend project
 ![16](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/16.png?raw=true)
 ![17](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/17.png?raw=true)
+
+**Feb 27th**
+![18](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/18.png?raw=true)
