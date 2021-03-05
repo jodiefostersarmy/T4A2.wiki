@@ -36,3 +36,9 @@ Below is the progression of my project management kanban board, which can also b
 
 **Feb 28th**
 ![19](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/19.png?raw=true)
+
+**Mar 4th**
+Due to trouble with foundational knowledge of certain aspects of MVC, the scope of this project has been scaled back to meet the minimum viable product, which is an app that is able to save words from a third party API. The issues and improvements will be added post CCC bootcamp, but to save a word into a folder may be pointless as of now.
+
+The screenshots of the project following this update shows the pivot in the direction of a more simplified version of the app. Although this may seem like a downgrade, I assure you that this will include a front-end with Jinja2 and also deployed in the cloud with the appropriate set up.
+
