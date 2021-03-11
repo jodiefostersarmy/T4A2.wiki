@@ -50,3 +50,13 @@ The screenshots of the project following this update shows the pivot in the dire
 As it stands, the kanban board currently looks like the below:
 
 ![21](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/21.png?raw=true)
+
+**Mar 11th**
+
+End of day review of tasks achieved.
+Through scaled back MVP, I was able to deploy the app to the cloud and also now begin to focus on writing tests and updating the docs.
+
+
+
+![22](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/22.png?raw=true)
+![23](https://github.com/jodiefostersarmy/T4A2/blob/main/docs/development/23.png?raw=true)
